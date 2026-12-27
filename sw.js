@@ -1,7 +1,7 @@
 // GitHub Pages may serve other apps on the same origin. Keep only our own scope and cache prefix.
 const root = new URL(self.registration.scope)
 const prefix = 'bridge-coach:' + root.pathname + ':'
-const build = 'bcfc39201dd8d207'
+const build = '48e3e31e4d290a69'
 const cacheName = prefix + build
 const files = ['index.html','manifest.webmanifest','icon-192.png','icon-512.png','icon-180.png']
 const local = name => new URL(name,root).href
