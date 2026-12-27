@@ -1,0 +1,32 @@
+{
+  "id": "./",
+  "name": "橋渡夾盒 · 日本兩爪練習室",
+  "short_name": "橋渡夾盒",
+  "description": "試機、睇盒位同練習日本兩爪橋渡。",
+  "lang": "zh-HK",
+  "scope": "./",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f0f5fb",
+  "theme_color": "#164ec3",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
